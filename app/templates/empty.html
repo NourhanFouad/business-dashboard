@@ -1,19 +1,17 @@
-<!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><title>Sales dashboard</title>
-<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:#f5f7f9;color:#14202b}
-.card{background:#fff;border:1px solid #e3e9ee;border-radius:10px;padding:28px;max-width:520px}
-button{background:#1f6f8b;color:#fff;border:0;padding:10px 16px;border-radius:6px;font:inherit;cursor:pointer}
-.flash{background:#fdecea;padding:10px;border-radius:6px;font-size:14px}</style></head>
-<body>
-<div class="card">
-  <h1>Sales dashboard</h1>
-  <p>Upload a sales sheet to see the numbers: a CSV or Excel file with date, product, quantity and price columns.</p>
-  {% for category, message in get_flashed_messages(with_categories=true) %}<p class="flash">{{ message }}</p>{% endfor %}
-  <form method="post" action="/upload" enctype="multipart/form-data">
-    <input type="file" name="file" accept=".csv,.xlsx" required>
-    <button type="submit">Upload</button>
-  </form>
+{% extends "base.html" %}
+{% block title %}Sales dashboard{% endblock %}
+
+{% block content %}
+<div style="max-width: 34rem; margin: 8vh auto 0">
+  <section class="card">
+    <h1>Sales dashboard</h1>
+    <p>Upload a sales sheet to see the numbers: a CSV or Excel file with date, product, quantity and price columns.</p>
+    <form method="post" action="/upload" enctype="multipart/form-data" class="stack" style="display: grid; gap: var(--space-3)">
+      <label for="file">Sales sheet
+        <input type="file" id="file" name="file" accept=".csv,.xlsx" required style="margin-top: var(--space-1)">
+      </label>
+      <button type="submit">Upload</button>
+    </form>
+  </section>
 </div>
-</body>
-</html>
+{% endblock %}
