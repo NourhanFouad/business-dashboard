@@ -1,0 +1,713 @@
+date,product,quantity,unit price,channel
+2026-10-16,Turkish coffee,4,30.00,delivery
+2026-10-16,Sourdough loaf,1,35.00,whatsapp
+2026-10-16,Croissant,2,18.00,walk-in
+2026-10-16,Sourdough loaf,4,35.00,walk-in
+2026-10-16,Whole wheat loaf,4,28.00,walk-in
+2026-10-16,Flat white,1,45.00,walk-in
+2026-10-16,Cinnamon roll,1,22.00,delivery
+2026-10-16,Croissant,1,18.00,walk-in
+2026-10-16,Sourdough loaf,2,35.00,whatsapp
+2026-10-16,Croissant,1,18.00,delivery
+2026-10-16,Whole wheat loaf,2,28.00,walk-in
+2026-10-17,Croissant,2,18.00,whatsapp
+2026-10-17,Sourdough loaf,1,35.00,delivery
+2026-10-17,Sourdough loaf,2,35.00,whatsapp
+2026-10-17,Cinnamon roll,4,22.00,whatsapp
+2026-10-17,Croissant,4,18.00,whatsapp
+2026-10-17,Whole wheat loaf,2,28.00,delivery
+2026-10-17,Flat white,1,45.00,delivery
+2026-10-17,Whole wheat loaf,4,28.00,whatsapp
+2026-10-17,Flat white,3,45.00,delivery
+2026-10-17,Turkish coffee,1,30.00,delivery
+2026-10-17,Croissant,3,18.00,walk-in
+2026-10-17,Turkish coffee,4,30.00,walk-in
+2026-10-17,Turkish coffee,1,30.00,delivery
+2026-10-17,Croissant,3,18.00,whatsapp
+2026-10-17,Cinnamon roll,4,22.00,delivery
+2026-10-18,Croissant,1,18.00,whatsapp
+2026-10-18,Croissant,1,18.00,walk-in
+2026-10-18,Flat white,3,45.00,delivery
+2026-10-18,Croissant,4,18.00,whatsapp
+2026-10-18,Cinnamon roll,3,22.00,walk-in
+2026-10-18,Turkish coffee,3,30.00,walk-in
+2026-10-18,Cinnamon roll,4,22.00,walk-in
+2026-10-18,Sourdough loaf,3,35.00,walk-in
+2026-10-18,Flat white,4,45.00,whatsapp
+2026-10-18,Turkish coffee,4,30.00,walk-in
+2026-10-18,Sourdough loaf,4,35.00,delivery
+2026-10-18,Whole wheat loaf,2,28.00,whatsapp
+2026-10-18,Flat white,3,45.00,delivery
+2026-10-18,Croissant,3,18.00,delivery
+2026-10-18,Turkish coffee,2,30.00,walk-in
+2026-10-18,Sourdough loaf,2,35.00,walk-in
+2026-10-18,Cinnamon roll,1,22.00,whatsapp
+2026-10-18,Flat white,2,45.00,whatsapp
+2026-10-19,Sourdough loaf,4,35.00,delivery
+2026-10-19,Whole wheat loaf,3,28.00,walk-in
+2026-10-19,Cinnamon roll,1,22.00,whatsapp
+2026-10-19,Turkish coffee,4,30.00,whatsapp
+2026-10-19,Whole wheat loaf,1,28.00,whatsapp
+2026-10-19,Cinnamon roll,1,22.00,walk-in
+2026-10-19,Sourdough loaf,2,35.00,whatsapp
+2026-10-19,Sourdough loaf,3,35.00,delivery
+2026-10-19,Sourdough loaf,1,35.00,delivery
+2026-10-19,Sourdough loaf,1,35.00,whatsapp
+2026-10-20,Sourdough loaf,2,35.00,delivery
+2026-10-20,Whole wheat loaf,3,28.00,whatsapp
+2026-10-20,Cinnamon roll,4,22.00,walk-in
+2026-10-20,Sourdough loaf,4,35.00,whatsapp
+2026-10-20,Croissant,3,18.00,walk-in
+2026-10-20,Sourdough loaf,3,35.00,delivery
+2026-10-20,Whole wheat loaf,2,28.00,delivery
+2026-10-20,Sourdough loaf,3,35.00,walk-in
+2026-10-20,Cinnamon roll,1,22.00,delivery
+2026-10-20,Whole wheat loaf,1,28.00,delivery
+2026-10-20,Flat white,3,45.00,walk-in
+2026-10-20,Whole wheat loaf,2,28.00,delivery
+2026-10-20,Croissant,3,18.00,delivery
+2026-10-20,Sourdough loaf,2,35.00,walk-in
+2026-10-20,Flat white,2,45.00,walk-in
+2026-10-21,Croissant,1,18.00,walk-in
+2026-10-21,Flat white,4,45.00,whatsapp
+2026-10-21,Sourdough loaf,3,35.00,whatsapp
+2026-10-21,Flat white,3,45.00,whatsapp
+2026-10-21,Sourdough loaf,1,35.00,walk-in
+2026-10-21,Croissant,3,18.00,walk-in
+2026-10-21,Croissant,1,18.00,whatsapp
+2026-10-21,Turkish coffee,3,30.00,delivery
+2026-10-21,Sourdough loaf,1,35.00,whatsapp
+2026-10-21,Flat white,2,45.00,whatsapp
+2026-10-21,Turkish coffee,4,30.00,delivery
+2026-10-21,Whole wheat loaf,4,28.00,whatsapp
+2026-10-21,Croissant,1,18.00,delivery
+2026-10-21,Sourdough loaf,2,35.00,walk-in
+2026-10-22,Croissant,4,18.00,delivery
+2026-10-22,Sourdough loaf,4,35.00,delivery
+2026-10-22,Turkish coffee,2,30.00,delivery
+2026-10-22,Croissant,1,18.00,walk-in
+2026-10-22,Flat white,1,45.00,delivery
+2026-10-22,Flat white,2,45.00,whatsapp
+2026-10-22,Turkish coffee,2,30.00,walk-in
+2026-10-22,Sourdough loaf,2,35.00,whatsapp
+2026-10-23,Whole wheat loaf,3,28.00,whatsapp
+2026-10-23,Croissant,2,18.00,walk-in
+2026-10-23,Turkish coffee,3,30.00,whatsapp
+2026-10-23,Cinnamon roll,4,22.00,delivery
+2026-10-23,Sourdough loaf,2,35.00,delivery
+2026-10-23,Croissant,4,18.00,walk-in
+2026-10-23,Cinnamon roll,2,22.00,walk-in
+2026-10-23,Sourdough loaf,1,35.00,delivery
+2026-10-23,Sourdough loaf,4,35.00,walk-in
+2026-10-23,Turkish coffee,1,30.00,walk-in
+2026-10-23,Sourdough loaf,1,35.00,walk-in
+2026-10-23,Croissant,1,18.00,walk-in
+2026-10-23,Croissant,2,18.00,delivery
+2026-10-23,Whole wheat loaf,4,28.00,delivery
+2026-10-24,Cinnamon roll,3,22.00,delivery
+2026-10-24,Turkish coffee,2,30.00,whatsapp
+2026-10-24,Sourdough loaf,1,35.00,whatsapp
+2026-10-24,Croissant,1,18.00,delivery
+2026-10-24,Whole wheat loaf,1,28.00,walk-in
+2026-10-24,Cinnamon roll,1,22.00,walk-in
+2026-10-24,Turkish coffee,3,30.00,walk-in
+2026-10-24,Whole wheat loaf,2,28.00,whatsapp
+2026-10-24,Sourdough loaf,1,35.00,whatsapp
+2026-10-25,Sourdough loaf,2,35.00,walk-in
+2026-10-25,Cinnamon roll,4,22.00,whatsapp
+2026-10-25,Croissant,3,18.00,whatsapp
+2026-10-25,Sourdough loaf,3,35.00,walk-in
+2026-10-25,Whole wheat loaf,4,28.00,whatsapp
+2026-10-25,Cinnamon roll,4,22.00,whatsapp
+2026-10-25,Croissant,3,18.00,delivery
+2026-10-25,Turkish coffee,1,30.00,walk-in
+2026-10-25,Turkish coffee,1,30.00,walk-in
+2026-10-25,Whole wheat loaf,1,28.00,walk-in
+2026-10-25,Whole wheat loaf,2,28.00,whatsapp
+2026-10-25,Flat white,3,45.00,whatsapp
+2026-10-25,Sourdough loaf,4,35.00,delivery
+2026-10-26,Sourdough loaf,1,35.00,delivery
+2026-10-26,Sourdough loaf,1,35.00,whatsapp
+2026-10-26,Turkish coffee,1,30.00,whatsapp
+2026-10-26,Sourdough loaf,2,35.00,walk-in
+2026-10-26,Whole wheat loaf,1,28.00,whatsapp
+2026-10-26,Sourdough loaf,4,35.00,whatsapp
+2026-10-26,Cinnamon roll,1,22.00,delivery
+2026-10-26,Cinnamon roll,1,22.00,walk-in
+2026-10-26,Whole wheat loaf,2,28.00,walk-in
+2026-10-26,Turkish coffee,3,30.00,delivery
+2026-10-26,Flat white,3,45.00,whatsapp
+2026-10-27,Cinnamon roll,3,22.00,whatsapp
+2026-10-27,Flat white,3,45.00,walk-in
+2026-10-27,Sourdough loaf,2,35.00,delivery
+2026-10-27,Croissant,4,18.00,walk-in
+2026-10-27,Cinnamon roll,4,22.00,delivery
+2026-10-27,Croissant,4,18.00,delivery
+2026-10-27,Whole wheat loaf,2,28.00,walk-in
+2026-10-27,Whole wheat loaf,2,28.00,whatsapp
+2026-10-27,Turkish coffee,1,30.00,walk-in
+2026-10-27,Sourdough loaf,3,35.00,whatsapp
+2026-10-27,Sourdough loaf,1,35.00,delivery
+2026-10-27,Flat white,3,45.00,delivery
+2026-10-27,Whole wheat loaf,3,28.00,walk-in
+2026-10-27,Croissant,2,18.00,whatsapp
+2026-10-28,Sourdough loaf,3,35.00,whatsapp
+2026-10-28,Turkish coffee,3,30.00,walk-in
+2026-10-28,Sourdough loaf,3,35.00,walk-in
+2026-10-28,Whole wheat loaf,1,28.00,whatsapp
+2026-10-28,Whole wheat loaf,4,28.00,whatsapp
+2026-10-28,Croissant,2,18.00,walk-in
+2026-10-28,Croissant,1,18.00,walk-in
+2026-10-28,Whole wheat loaf,1,28.00,walk-in
+2026-10-28,Whole wheat loaf,1,28.00,whatsapp
+2026-10-28,Sourdough loaf,3,35.00,delivery
+2026-10-28,Sourdough loaf,2,35.00,delivery
+2026-10-28,Turkish coffee,4,30.00,whatsapp
+2026-10-28,Flat white,4,45.00,walk-in
+2026-10-29,Flat white,2,45.00,walk-in
+2026-10-29,Flat white,4,45.00,delivery
+2026-10-29,Cinnamon roll,2,22.00,delivery
+2026-10-29,Flat white,1,45.00,delivery
+2026-10-29,Croissant,2,18.00,walk-in
+2026-10-29,Sourdough loaf,2,35.00,delivery
+2026-10-29,Whole wheat loaf,1,28.00,whatsapp
+2026-10-29,Flat white,1,45.00,delivery
+2026-10-29,Sourdough loaf,2,35.00,whatsapp
+2026-10-29,Whole wheat loaf,4,28.00,walk-in
+2026-10-30,Turkish coffee,1,30.00,delivery
+2026-10-30,Croissant,4,18.00,whatsapp
+2026-10-30,Flat white,3,45.00,walk-in
+2026-10-30,Flat white,2,45.00,walk-in
+2026-10-30,Flat white,4,45.00,whatsapp
+2026-10-30,Flat white,1,45.00,whatsapp
+2026-10-30,Turkish coffee,3,30.00,walk-in
+2026-10-30,Cinnamon roll,2,22.00,walk-in
+2026-10-30,Croissant,3,18.00,whatsapp
+2026-10-30,Cinnamon roll,3,22.00,delivery
+2026-10-30,Croissant,1,18.00,whatsapp
+2026-10-30,Sourdough loaf,3,35.00,delivery
+2026-10-30,Sourdough loaf,2,35.00,delivery
+2026-10-30,Croissant,3,18.00,whatsapp
+2026-10-30,Croissant,1,18.00,delivery
+2026-10-30,Sourdough loaf,1,35.00,whatsapp
+2026-10-30,Sourdough loaf,4,35.00,walk-in
+2026-10-31,Turkish coffee,4,30.00,whatsapp
+2026-10-31,Whole wheat loaf,2,28.00,walk-in
+2026-10-31,Croissant,2,18.00,delivery
+2026-10-31,Croissant,3,18.00,walk-in
+2026-10-31,Cinnamon roll,3,22.00,walk-in
+2026-10-31,Cinnamon roll,2,22.00,whatsapp
+2026-10-31,Turkish coffee,4,30.00,whatsapp
+2026-10-31,Sourdough loaf,1,35.00,whatsapp
+2026-10-31,Cinnamon roll,4,22.00,whatsapp
+2026-10-31,Flat white,4,45.00,whatsapp
+2026-10-31,Whole wheat loaf,1,28.00,whatsapp
+2026-10-31,Sourdough loaf,3,35.00,whatsapp
+2026-10-31,Sourdough loaf,2,35.00,delivery
+2026-10-31,Sourdough loaf,3,35.00,whatsapp
+2026-11-01,Sourdough loaf,4,35.00,delivery
+2026-11-01,Sourdough loaf,4,35.00,whatsapp
+2026-11-01,Flat white,3,45.00,walk-in
+2026-11-01,Sourdough loaf,3,35.00,delivery
+2026-11-01,Turkish coffee,2,30.00,whatsapp
+2026-11-01,Croissant,3,18.00,walk-in
+2026-11-01,Flat white,4,45.00,walk-in
+2026-11-01,Flat white,4,45.00,delivery
+2026-11-01,Croissant,1,18.00,walk-in
+2026-11-01,Turkish coffee,4,30.00,whatsapp
+2026-11-01,Cinnamon roll,2,22.00,delivery
+2026-11-02,Croissant,2,18.00,walk-in
+2026-11-02,Croissant,3,18.00,whatsapp
+2026-11-02,Whole wheat loaf,3,28.00,whatsapp
+2026-11-02,Cinnamon roll,3,22.00,whatsapp
+2026-11-02,Croissant,4,18.00,walk-in
+2026-11-02,Sourdough loaf,2,35.00,walk-in
+2026-11-02,Sourdough loaf,4,35.00,delivery
+2026-11-02,Sourdough loaf,3,35.00,whatsapp
+2026-11-02,Croissant,2,18.00,walk-in
+2026-11-02,Sourdough loaf,3,35.00,delivery
+2026-11-03,Whole wheat loaf,3,28.00,whatsapp
+2026-11-03,Flat white,2,45.00,walk-in
+2026-11-03,Flat white,4,45.00,whatsapp
+2026-11-03,Croissant,2,18.00,whatsapp
+2026-11-03,Whole wheat loaf,1,28.00,whatsapp
+2026-11-03,Whole wheat loaf,3,28.00,walk-in
+2026-11-03,Cinnamon roll,2,22.00,walk-in
+2026-11-04,Turkish coffee,4,30.00,whatsapp
+2026-11-04,Cinnamon roll,4,22.00,whatsapp
+2026-11-04,Flat white,1,45.00,walk-in
+2026-11-04,Sourdough loaf,4,35.00,delivery
+2026-11-04,Croissant,1,18.00,whatsapp
+2026-11-04,Turkish coffee,4,30.00,whatsapp
+2026-11-04,Whole wheat loaf,1,28.00,walk-in
+2026-11-04,Sourdough loaf,1,35.00,delivery
+2026-11-04,Cinnamon roll,4,22.00,walk-in
+2026-11-04,Croissant,1,18.00,walk-in
+2026-11-05,Sourdough loaf,1,35.00,delivery
+2026-11-05,Cinnamon roll,2,22.00,delivery
+2026-11-05,Whole wheat loaf,4,28.00,delivery
+2026-11-05,Flat white,1,45.00,walk-in
+2026-11-05,Whole wheat loaf,2,28.00,whatsapp
+2026-11-05,Whole wheat loaf,1,28.00,walk-in
+2026-11-05,Croissant,4,18.00,whatsapp
+2026-11-05,Turkish coffee,2,30.00,whatsapp
+2026-11-05,Croissant,2,18.00,walk-in
+2026-11-05,Turkish coffee,3,30.00,walk-in
+2026-11-05,Sourdough loaf,4,35.00,delivery
+2026-11-05,Cinnamon roll,1,22.00,whatsapp
+2026-11-05,Sourdough loaf,4,35.00,whatsapp
+2026-11-05,Sourdough loaf,1,35.00,delivery
+2026-11-05,Whole wheat loaf,4,28.00,whatsapp
+2026-11-05,Cinnamon roll,2,22.00,walk-in
+2026-11-05,Flat white,1,45.00,walk-in
+2026-11-05,Croissant,2,18.00,whatsapp
+2026-11-06,Flat white,2,45.00,whatsapp
+2026-11-06,Sourdough loaf,3,35.00,walk-in
+2026-11-06,Turkish coffee,4,30.00,delivery
+2026-11-06,Sourdough loaf,2,35.00,whatsapp
+2026-11-06,Croissant,1,18.00,delivery
+2026-11-06,Sourdough loaf,4,35.00,walk-in
+2026-11-06,Sourdough loaf,2,35.00,whatsapp
+2026-11-06,Sourdough loaf,1,35.00,walk-in
+2026-11-06,Whole wheat loaf,3,28.00,delivery
+2026-11-06,Sourdough loaf,1,35.00,walk-in
+2026-11-06,Whole wheat loaf,2,28.00,delivery
+2026-11-06,Turkish coffee,4,30.00,walk-in
+2026-11-06,Whole wheat loaf,4,28.00,whatsapp
+2026-11-06,Turkish coffee,4,30.00,walk-in
+2026-11-06,Sourdough loaf,1,35.00,whatsapp
+2026-11-06,Sourdough loaf,4,35.00,walk-in
+2026-11-06,Croissant,2,18.00,whatsapp
+2026-11-06,Whole wheat loaf,3,28.00,whatsapp
+2026-11-07,Sourdough loaf,4,35.00,walk-in
+2026-11-07,Whole wheat loaf,4,28.00,walk-in
+2026-11-07,Whole wheat loaf,4,28.00,walk-in
+2026-11-07,Cinnamon roll,2,22.00,delivery
+2026-11-07,Flat white,1,45.00,whatsapp
+2026-11-07,Sourdough loaf,1,35.00,walk-in
+2026-11-07,Whole wheat loaf,1,28.00,delivery
+2026-11-08,Whole wheat loaf,3,28.00,delivery
+2026-11-08,Sourdough loaf,3,35.00,whatsapp
+2026-11-08,Whole wheat loaf,1,28.00,walk-in
+2026-11-08,Flat white,1,45.00,whatsapp
+2026-11-08,Cinnamon roll,4,22.00,whatsapp
+2026-11-08,Flat white,4,45.00,whatsapp
+2026-11-08,Sourdough loaf,4,35.00,walk-in
+2026-11-08,Sourdough loaf,3,35.00,delivery
+2026-11-08,Flat white,2,45.00,whatsapp
+2026-11-08,Flat white,4,45.00,whatsapp
+2026-11-08,Flat white,1,45.00,delivery
+2026-11-09,Whole wheat loaf,2,28.00,walk-in
+2026-11-09,Croissant,1,18.00,whatsapp
+2026-11-09,Croissant,3,18.00,walk-in
+2026-11-09,Turkish coffee,1,30.00,walk-in
+2026-11-09,Whole wheat loaf,1,28.00,walk-in
+2026-11-09,Sourdough loaf,4,35.00,delivery
+2026-11-09,Turkish coffee,2,30.00,walk-in
+2026-11-09,Sourdough loaf,4,35.00,delivery
+2026-11-09,Turkish coffee,2,30.00,delivery
+2026-11-10,Flat white,1,45.00,whatsapp
+2026-11-10,Whole wheat loaf,3,28.00,whatsapp
+2026-11-10,Whole wheat loaf,3,28.00,walk-in
+2026-11-10,Croissant,2,18.00,walk-in
+2026-11-10,Sourdough loaf,3,35.00,delivery
+2026-11-10,Sourdough loaf,1,35.00,whatsapp
+2026-11-10,Whole wheat loaf,2,28.00,delivery
+2026-11-10,Croissant,1,18.00,delivery
+2026-11-10,Croissant,1,18.00,walk-in
+2026-11-10,Sourdough loaf,2,35.00,whatsapp
+2026-11-10,Turkish coffee,1,30.00,whatsapp
+2026-11-10,Sourdough loaf,1,35.00,walk-in
+2026-11-10,Cinnamon roll,2,22.00,walk-in
+2026-11-10,Whole wheat loaf,2,28.00,whatsapp
+2026-11-11,Whole wheat loaf,1,28.00,walk-in
+2026-11-11,Cinnamon roll,3,22.00,walk-in
+2026-11-11,Sourdough loaf,3,35.00,walk-in
+2026-11-11,Sourdough loaf,3,35.00,walk-in
+2026-11-11,Croissant,2,18.00,walk-in
+2026-11-11,Flat white,4,45.00,delivery
+2026-11-11,Whole wheat loaf,3,28.00,walk-in
+2026-11-11,Sourdough loaf,4,35.00,delivery
+2026-11-11,Croissant,4,18.00,walk-in
+2026-11-11,Flat white,2,45.00,delivery
+2026-11-11,Croissant,2,18.00,whatsapp
+2026-11-11,Cinnamon roll,4,22.00,whatsapp
+2026-11-11,Cinnamon roll,4,22.00,walk-in
+2026-11-11,Whole wheat loaf,3,28.00,whatsapp
+2026-11-11,Croissant,3,18.00,delivery
+2026-11-12,Whole wheat loaf,4,28.00,walk-in
+2026-11-12,Turkish coffee,4,30.00,walk-in
+2026-11-12,Croissant,1,18.00,whatsapp
+2026-11-12,Croissant,3,18.00,whatsapp
+2026-11-12,Flat white,2,45.00,walk-in
+2026-11-12,Sourdough loaf,2,35.00,delivery
+2026-11-12,Flat white,4,45.00,walk-in
+2026-11-12,Croissant,3,18.00,delivery
+2026-11-12,Croissant,2,18.00,whatsapp
+2026-11-13,Sourdough loaf,2,35.00,walk-in
+2026-11-13,Sourdough loaf,4,35.00,walk-in
+2026-11-13,Whole wheat loaf,1,28.00,whatsapp
+2026-11-13,Whole wheat loaf,4,28.00,walk-in
+2026-11-13,Turkish coffee,2,30.00,delivery
+2026-11-13,Flat white,2,45.00,delivery
+2026-11-13,Croissant,2,18.00,whatsapp
+2026-11-13,Sourdough loaf,2,35.00,walk-in
+2026-11-13,Whole wheat loaf,2,28.00,whatsapp
+2026-11-13,Whole wheat loaf,2,28.00,walk-in
+2026-11-14,Flat white,2,45.00,walk-in
+2026-11-14,Turkish coffee,1,30.00,delivery
+2026-11-14,Flat white,1,45.00,whatsapp
+2026-11-14,Croissant,3,18.00,delivery
+2026-11-14,Croissant,2,18.00,whatsapp
+2026-11-14,Whole wheat loaf,3,28.00,whatsapp
+2026-11-14,Croissant,2,18.00,walk-in
+2026-11-14,Sourdough loaf,4,35.00,whatsapp
+2026-11-14,Sourdough loaf,4,35.00,walk-in
+2026-11-14,Flat white,4,45.00,walk-in
+2026-11-14,Sourdough loaf,3,35.00,whatsapp
+2026-11-14,Whole wheat loaf,4,28.00,delivery
+2026-11-14,Croissant,1,18.00,walk-in
+2026-11-14,Cinnamon roll,1,22.00,delivery
+2026-11-14,Whole wheat loaf,1,28.00,walk-in
+2026-11-14,Flat white,4,45.00,delivery
+2026-11-14,Turkish coffee,2,30.00,walk-in
+2026-11-15,Turkish coffee,1,30.00,walk-in
+2026-11-15,Sourdough loaf,4,35.00,whatsapp
+2026-11-15,Turkish coffee,2,30.00,delivery
+2026-11-15,Flat white,2,45.00,walk-in
+2026-11-15,Flat white,3,45.00,walk-in
+2026-11-15,Whole wheat loaf,3,28.00,whatsapp
+2026-11-15,Sourdough loaf,4,35.00,walk-in
+2026-11-16,Whole wheat loaf,2,28.00,whatsapp
+2026-11-16,Whole wheat loaf,2,28.00,walk-in
+2026-11-16,Croissant,3,18.00,delivery
+2026-11-16,Whole wheat loaf,4,28.00,walk-in
+2026-11-16,Flat white,3,45.00,walk-in
+2026-11-16,Flat white,1,45.00,delivery
+2026-11-16,Flat white,4,45.00,delivery
+2026-11-16,Croissant,1,18.00,whatsapp
+2026-11-16,Turkish coffee,4,30.00,delivery
+2026-11-16,Flat white,3,45.00,whatsapp
+2026-11-16,Turkish coffee,2,30.00,whatsapp
+2026-11-16,Whole wheat loaf,1,28.00,whatsapp
+2026-11-16,Sourdough loaf,1,35.00,whatsapp
+2026-11-16,Flat white,3,45.00,whatsapp
+2026-11-16,Cinnamon roll,3,22.00,delivery
+2026-11-17,Flat white,2,45.00,walk-in
+2026-11-17,Whole wheat loaf,4,28.00,whatsapp
+2026-11-17,Croissant,1,18.00,walk-in
+2026-11-17,Croissant,1,18.00,walk-in
+2026-11-17,Sourdough loaf,3,35.00,whatsapp
+2026-11-17,Sourdough loaf,3,35.00,delivery
+2026-11-18,Croissant,3,18.00,delivery
+2026-11-18,Sourdough loaf,3,35.00,delivery
+2026-11-18,Flat white,2,45.00,walk-in
+2026-11-18,Sourdough loaf,2,35.00,delivery
+2026-11-18,Sourdough loaf,1,35.00,walk-in
+2026-11-18,Cinnamon roll,3,22.00,whatsapp
+2026-11-18,Flat white,1,45.00,walk-in
+2026-11-18,Cinnamon roll,3,22.00,delivery
+2026-11-18,Cinnamon roll,4,22.00,delivery
+2026-11-19,Flat white,2,45.00,walk-in
+2026-11-19,Turkish coffee,1,30.00,walk-in
+2026-11-19,Croissant,4,18.00,walk-in
+2026-11-19,Sourdough loaf,1,35.00,walk-in
+2026-11-19,Sourdough loaf,2,35.00,walk-in
+2026-11-19,Croissant,4,18.00,delivery
+2026-11-19,Sourdough loaf,3,35.00,walk-in
+2026-11-19,Whole wheat loaf,1,28.00,delivery
+2026-11-19,Flat white,1,45.00,whatsapp
+2026-11-19,Flat white,4,45.00,walk-in
+2026-11-19,Flat white,4,45.00,walk-in
+2026-11-19,Sourdough loaf,1,35.00,whatsapp
+2026-11-19,Sourdough loaf,1,35.00,walk-in
+2026-11-19,Whole wheat loaf,3,28.00,delivery
+2026-11-20,Whole wheat loaf,4,28.00,delivery
+2026-11-20,Flat white,3,45.00,whatsapp
+2026-11-20,Cinnamon roll,2,22.00,walk-in
+2026-11-20,Turkish coffee,1,30.00,walk-in
+2026-11-20,Whole wheat loaf,2,28.00,delivery
+2026-11-20,Sourdough loaf,2,35.00,delivery
+2026-11-21,Sourdough loaf,4,35.00,whatsapp
+2026-11-21,Cinnamon roll,4,22.00,delivery
+2026-11-21,Turkish coffee,4,30.00,whatsapp
+2026-11-21,Flat white,1,45.00,walk-in
+2026-11-21,Croissant,2,18.00,delivery
+2026-11-21,Turkish coffee,2,30.00,whatsapp
+2026-11-21,Cinnamon roll,1,22.00,delivery
+2026-11-21,Turkish coffee,2,30.00,walk-in
+2026-11-21,Sourdough loaf,1,35.00,delivery
+2026-11-21,Turkish coffee,3,30.00,walk-in
+2026-11-21,Cinnamon roll,1,22.00,walk-in
+2026-11-22,Cinnamon roll,1,22.00,delivery
+2026-11-22,Sourdough loaf,1,35.00,walk-in
+2026-11-22,Flat white,3,45.00,walk-in
+2026-11-22,Flat white,1,45.00,delivery
+2026-11-22,Turkish coffee,1,30.00,walk-in
+2026-11-22,Sourdough loaf,1,35.00,walk-in
+2026-11-22,Sourdough loaf,1,35.00,delivery
+2026-11-22,Cinnamon roll,4,22.00,walk-in
+2026-11-23,Sourdough loaf,2,35.00,whatsapp
+2026-11-23,Whole wheat loaf,4,28.00,whatsapp
+2026-11-23,Sourdough loaf,3,35.00,whatsapp
+2026-11-23,Sourdough loaf,3,35.00,whatsapp
+2026-11-23,Flat white,4,45.00,whatsapp
+2026-11-23,Cinnamon roll,1,22.00,whatsapp
+2026-11-23,Sourdough loaf,1,35.00,whatsapp
+2026-11-23,Croissant,1,18.00,delivery
+2026-11-24,Sourdough loaf,1,35.00,delivery
+2026-11-24,Flat white,2,45.00,whatsapp
+2026-11-24,Sourdough loaf,2,35.00,whatsapp
+2026-11-24,Flat white,1,45.00,walk-in
+2026-11-24,Whole wheat loaf,1,28.00,whatsapp
+2026-11-24,Cinnamon roll,2,22.00,whatsapp
+2026-11-24,Croissant,3,18.00,delivery
+2026-11-24,Turkish coffee,3,30.00,walk-in
+2026-11-24,Turkish coffee,2,30.00,whatsapp
+2026-11-24,Sourdough loaf,1,35.00,whatsapp
+2026-11-24,Flat white,1,45.00,delivery
+2026-11-24,Whole wheat loaf,1,28.00,whatsapp
+2026-11-24,Turkish coffee,1,30.00,whatsapp
+2026-11-24,Turkish coffee,1,30.00,whatsapp
+2026-11-24,Sourdough loaf,3,35.00,whatsapp
+2026-11-25,Croissant,4,18.00,delivery
+2026-11-25,Sourdough loaf,4,35.00,walk-in
+2026-11-25,Croissant,1,18.00,whatsapp
+2026-11-25,Croissant,2,18.00,whatsapp
+2026-11-25,Cinnamon roll,3,22.00,walk-in
+2026-11-25,Croissant,3,18.00,delivery
+2026-11-25,Sourdough loaf,3,35.00,whatsapp
+2026-11-25,Cinnamon roll,2,22.00,delivery
+2026-11-25,Sourdough loaf,3,35.00,delivery
+2026-11-25,Flat white,2,45.00,delivery
+2026-11-25,Sourdough loaf,2,35.00,delivery
+2026-11-25,Whole wheat loaf,3,28.00,walk-in
+2026-11-25,Sourdough loaf,2,35.00,whatsapp
+2026-11-25,Turkish coffee,1,30.00,walk-in
+2026-11-26,Sourdough loaf,4,35.00,walk-in
+2026-11-26,Turkish coffee,3,30.00,delivery
+2026-11-26,Whole wheat loaf,3,28.00,walk-in
+2026-11-26,Sourdough loaf,1,35.00,whatsapp
+2026-11-26,Sourdough loaf,4,35.00,whatsapp
+2026-11-26,Sourdough loaf,4,35.00,whatsapp
+2026-11-26,Cinnamon roll,3,22.00,whatsapp
+2026-11-26,Sourdough loaf,3,35.00,delivery
+2026-11-26,Flat white,1,45.00,delivery
+2026-11-26,Whole wheat loaf,4,28.00,delivery
+2026-11-26,Croissant,4,18.00,walk-in
+2026-11-26,Cinnamon roll,2,22.00,delivery
+2026-11-26,Sourdough loaf,1,35.00,whatsapp
+2026-11-26,Croissant,3,18.00,delivery
+2026-11-26,Cinnamon roll,4,22.00,walk-in
+2026-11-26,Flat white,2,45.00,whatsapp
+2026-11-27,Croissant,1,18.00,delivery
+2026-11-27,Flat white,2,45.00,delivery
+2026-11-27,Whole wheat loaf,1,28.00,whatsapp
+2026-11-27,Flat white,1,45.00,walk-in
+2026-11-27,Whole wheat loaf,2,28.00,walk-in
+2026-11-27,Cinnamon roll,2,22.00,delivery
+2026-11-27,Whole wheat loaf,4,28.00,delivery
+2026-11-27,Sourdough loaf,4,35.00,delivery
+2026-11-27,Sourdough loaf,3,35.00,delivery
+2026-11-27,Whole wheat loaf,4,28.00,walk-in
+2026-11-27,Turkish coffee,2,30.00,whatsapp
+2026-11-27,Croissant,1,18.00,delivery
+2026-11-28,Whole wheat loaf,1,28.00,whatsapp
+2026-11-28,Whole wheat loaf,4,28.00,walk-in
+2026-11-28,Sourdough loaf,4,35.00,whatsapp
+2026-11-28,Cinnamon roll,3,22.00,delivery
+2026-11-28,Whole wheat loaf,2,28.00,whatsapp
+2026-11-28,Flat white,2,45.00,whatsapp
+2026-11-28,Croissant,2,18.00,walk-in
+2026-11-28,Turkish coffee,1,30.00,delivery
+2026-11-28,Sourdough loaf,2,35.00,walk-in
+2026-11-28,Whole wheat loaf,4,28.00,whatsapp
+2026-11-28,Turkish coffee,2,30.00,whatsapp
+2026-11-28,Whole wheat loaf,2,28.00,whatsapp
+2026-11-28,Cinnamon roll,3,22.00,whatsapp
+2026-11-28,Cinnamon roll,4,22.00,walk-in
+2026-11-28,Flat white,3,45.00,whatsapp
+2026-11-29,Cinnamon roll,3,22.00,whatsapp
+2026-11-29,Croissant,1,18.00,delivery
+2026-11-29,Turkish coffee,2,30.00,whatsapp
+2026-11-29,Flat white,1,45.00,walk-in
+2026-11-29,Flat white,3,45.00,walk-in
+2026-11-29,Croissant,3,18.00,delivery
+2026-11-29,Croissant,1,18.00,walk-in
+2026-11-29,Turkish coffee,3,30.00,whatsapp
+2026-11-29,Cinnamon roll,2,22.00,walk-in
+2026-11-30,Flat white,3,45.00,walk-in
+2026-11-30,Sourdough loaf,4,35.00,delivery
+2026-11-30,Sourdough loaf,1,35.00,delivery
+2026-11-30,Turkish coffee,3,30.00,walk-in
+2026-11-30,Croissant,2,18.00,delivery
+2026-11-30,Sourdough loaf,4,35.00,delivery
+2026-11-30,Turkish coffee,1,30.00,whatsapp
+2026-11-30,Croissant,2,18.00,whatsapp
+2026-12-01,Croissant,4,18.00,whatsapp
+2026-12-01,Turkish coffee,4,30.00,walk-in
+2026-12-01,Croissant,1,18.00,walk-in
+2026-12-01,Flat white,4,45.00,delivery
+2026-12-01,Croissant,3,18.00,whatsapp
+2026-12-01,Whole wheat loaf,4,28.00,delivery
+2026-12-01,Sourdough loaf,3,35.00,delivery
+2026-12-01,Cinnamon roll,1,22.00,delivery
+2026-12-01,Sourdough loaf,3,35.00,walk-in
+2026-12-01,Croissant,4,18.00,walk-in
+2026-12-01,Sourdough loaf,4,35.00,delivery
+2026-12-01,Sourdough loaf,1,35.00,delivery
+2026-12-01,Whole wheat loaf,4,28.00,delivery
+2026-12-02,Flat white,2,45.00,whatsapp
+2026-12-02,Croissant,4,18.00,whatsapp
+2026-12-02,Croissant,3,18.00,whatsapp
+2026-12-02,Whole wheat loaf,4,28.00,whatsapp
+2026-12-02,Whole wheat loaf,3,28.00,delivery
+2026-12-02,Whole wheat loaf,2,28.00,delivery
+2026-12-02,Croissant,1,18.00,whatsapp
+2026-12-02,Sourdough loaf,3,35.00,walk-in
+2026-12-02,Croissant,1,18.00,walk-in
+2026-12-02,Whole wheat loaf,4,28.00,delivery
+2026-12-02,Croissant,4,18.00,whatsapp
+2026-12-02,Sourdough loaf,1,35.00,walk-in
+2026-12-02,Flat white,4,45.00,delivery
+2026-12-02,Flat white,1,45.00,delivery
+2026-12-03,Cinnamon roll,2,22.00,delivery
+2026-12-03,Cinnamon roll,1,22.00,walk-in
+2026-12-03,Sourdough loaf,4,35.00,delivery
+2026-12-03,Flat white,1,45.00,delivery
+2026-12-03,Sourdough loaf,1,35.00,whatsapp
+2026-12-03,Flat white,1,45.00,whatsapp
+2026-12-03,Flat white,2,45.00,whatsapp
+2026-12-03,Croissant,3,18.00,whatsapp
+2026-12-03,Sourdough loaf,1,35.00,whatsapp
+2026-12-03,Sourdough loaf,1,35.00,whatsapp
+2026-12-03,Croissant,1,18.00,walk-in
+2026-12-03,Flat white,4,45.00,delivery
+2026-12-03,Cinnamon roll,4,22.00,whatsapp
+2026-12-03,Sourdough loaf,4,35.00,delivery
+2026-12-04,Turkish coffee,2,30.00,whatsapp
+2026-12-04,Flat white,1,45.00,walk-in
+2026-12-04,Cinnamon roll,2,22.00,walk-in
+2026-12-04,Cinnamon roll,4,22.00,walk-in
+2026-12-04,Sourdough loaf,1,35.00,walk-in
+2026-12-04,Sourdough loaf,1,35.00,walk-in
+2026-12-04,Croissant,3,18.00,delivery
+2026-12-04,Croissant,4,18.00,delivery
+2026-12-04,Flat white,1,45.00,whatsapp
+2026-12-04,Flat white,2,45.00,delivery
+2026-12-04,Flat white,3,45.00,delivery
+2026-12-04,Croissant,4,18.00,whatsapp
+2026-12-04,Cinnamon roll,3,22.00,walk-in
+2026-12-04,Cinnamon roll,1,22.00,walk-in
+2026-12-04,Sourdough loaf,1,35.00,whatsapp
+2026-12-05,Whole wheat loaf,2,28.00,whatsapp
+2026-12-05,Cinnamon roll,3,22.00,whatsapp
+2026-12-05,Turkish coffee,4,30.00,whatsapp
+2026-12-05,Cinnamon roll,2,22.00,walk-in
+2026-12-05,Whole wheat loaf,2,28.00,delivery
+2026-12-05,Flat white,4,45.00,whatsapp
+2026-12-05,Flat white,4,45.00,whatsapp
+2026-12-05,Flat white,3,45.00,whatsapp
+2026-12-05,Whole wheat loaf,3,28.00,delivery
+2026-12-05,Flat white,1,45.00,walk-in
+2026-12-06,Flat white,4,45.00,walk-in
+2026-12-06,Whole wheat loaf,4,28.00,delivery
+2026-12-06,Flat white,2,45.00,whatsapp
+2026-12-06,Whole wheat loaf,1,28.00,whatsapp
+2026-12-06,Whole wheat loaf,4,28.00,walk-in
+2026-12-06,Croissant,1,18.00,whatsapp
+2026-12-06,Flat white,2,45.00,whatsapp
+2026-12-06,Turkish coffee,4,30.00,whatsapp
+2026-12-06,Croissant,4,18.00,whatsapp
+2026-12-06,Sourdough loaf,2,35.00,whatsapp
+2026-12-06,Cinnamon roll,4,22.00,whatsapp
+2026-12-06,Cinnamon roll,3,22.00,delivery
+2026-12-06,Flat white,4,45.00,whatsapp
+2026-12-06,Croissant,3,18.00,walk-in
+2026-12-06,Sourdough loaf,3,35.00,delivery
+2026-12-07,Croissant,2,18.00,walk-in
+2026-12-07,Sourdough loaf,1,35.00,walk-in
+2026-12-07,Flat white,3,45.00,whatsapp
+2026-12-07,Croissant,3,18.00,whatsapp
+2026-12-07,Flat white,2,45.00,walk-in
+2026-12-07,Sourdough loaf,4,35.00,whatsapp
+2026-12-07,Flat white,3,45.00,delivery
+2026-12-07,Croissant,1,18.00,walk-in
+2026-12-07,Whole wheat loaf,1,28.00,whatsapp
+2026-12-07,Whole wheat loaf,1,28.00,walk-in
+2026-12-07,Sourdough loaf,4,35.00,delivery
+2026-12-08,Sourdough loaf,3,35.00,whatsapp
+2026-12-08,Sourdough loaf,4,35.00,delivery
+2026-12-08,Flat white,2,45.00,whatsapp
+2026-12-08,Flat white,3,45.00,walk-in
+2026-12-08,Turkish coffee,4,30.00,walk-in
+2026-12-08,Sourdough loaf,1,35.00,delivery
+2026-12-08,Whole wheat loaf,4,28.00,whatsapp
+2026-12-08,Turkish coffee,1,30.00,delivery
+2026-12-08,Cinnamon roll,1,22.00,delivery
+2026-12-08,Turkish coffee,3,30.00,whatsapp
+2026-12-08,Croissant,1,18.00,delivery
+2026-12-08,Croissant,2,18.00,whatsapp
+2026-12-08,Flat white,3,45.00,walk-in
+2026-12-08,Turkish coffee,2,30.00,walk-in
+2026-12-08,Sourdough loaf,3,35.00,whatsapp
+2026-12-09,Turkish coffee,1,30.00,walk-in
+2026-12-09,Whole wheat loaf,4,28.00,walk-in
+2026-12-09,Sourdough loaf,3,35.00,walk-in
+2026-12-09,Turkish coffee,3,30.00,delivery
+2026-12-09,Croissant,1,18.00,whatsapp
+2026-12-09,Whole wheat loaf,3,28.00,whatsapp
+2026-12-10,Whole wheat loaf,4,28.00,walk-in
+2026-12-10,Croissant,2,18.00,delivery
+2026-12-10,Turkish coffee,4,30.00,delivery
+2026-12-10,Turkish coffee,1,30.00,walk-in
+2026-12-10,Turkish coffee,2,30.00,walk-in
+2026-12-10,Turkish coffee,3,30.00,delivery
+2026-12-10,Sourdough loaf,4,35.00,walk-in
+2026-12-11,Flat white,1,45.00,whatsapp
+2026-12-11,Turkish coffee,3,30.00,walk-in
+2026-12-11,Croissant,3,18.00,walk-in
+2026-12-11,Whole wheat loaf,1,28.00,walk-in
+2026-12-11,Cinnamon roll,2,22.00,whatsapp
+2026-12-11,Flat white,3,45.00,whatsapp
+2026-12-11,Croissant,2,18.00,walk-in
+2026-12-11,Whole wheat loaf,3,28.00,whatsapp
+2026-12-11,Flat white,3,45.00,whatsapp
+2026-12-11,Sourdough loaf,4,35.00,whatsapp
+2026-12-11,Sourdough loaf,1,35.00,delivery
+2026-12-11,Turkish coffee,2,30.00,delivery
+2026-12-12,Flat white,1,45.00,whatsapp
+2026-12-12,Flat white,3,45.00,whatsapp
+2026-12-12,Turkish coffee,2,30.00,walk-in
+2026-12-12,Sourdough loaf,3,35.00,whatsapp
+2026-12-12,Turkish coffee,1,30.00,delivery
+2026-12-12,Turkish coffee,2,30.00,delivery
+2026-12-12,Sourdough loaf,3,35.00,delivery
+2026-12-12,Sourdough loaf,1,35.00,delivery
+2026-12-12,Whole wheat loaf,3,28.00,whatsapp
+2026-12-12,Sourdough loaf,4,35.00,walk-in
+2026-12-12,Whole wheat loaf,2,28.00,walk-in
+2026-12-12,Flat white,2,45.00,delivery
+2026-12-12,Sourdough loaf,1,35.00,walk-in
+2026-12-13,Flat white,3,45.00,walk-in
+2026-12-13,Sourdough loaf,2,35.00,delivery
+2026-12-13,Whole wheat loaf,1,28.00,walk-in
+2026-12-13,Cinnamon roll,4,22.00,delivery
+2026-12-13,Turkish coffee,3,30.00,whatsapp
+2026-12-13,Whole wheat loaf,4,28.00,walk-in
+2026-12-13,Sourdough loaf,4,35.00,walk-in
+2026-12-13,Flat white,3,45.00,walk-in
+2026-12-13,Sourdough loaf,3,35.00,walk-in
+2026-12-13,Sourdough loaf,3,35.00,delivery
+2026-12-13,Croissant,1,18.00,whatsapp
+2026-12-13,Croissant,4,18.00,delivery
+2026-12-13,Sourdough loaf,3,35.00,delivery
+2026-12-13,Whole wheat loaf,3,28.00,delivery
+2026-12-13,Flat white,1,45.00,whatsapp
+2026-12-14,Turkish coffee,4,30.00,whatsapp
+2026-12-14,Croissant,2,18.00,walk-in
+2026-12-14,Whole wheat loaf,1,28.00,walk-in
+2026-12-14,Cinnamon roll,2,22.00,walk-in
+2026-12-14,Whole wheat loaf,1,28.00,walk-in
+2026-12-14,Sourdough loaf,2,35.00,whatsapp
+2026-12-14,Sourdough loaf,4,35.00,delivery
